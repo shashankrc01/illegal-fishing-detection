@@ -23,7 +23,7 @@ I trained an XGBoost classifier with scale_pos_weight to handle imbalance. On a 
 
 Feature importance ranked mean_dist_shore highest, followed by speed variability, max speed, and course change.
 
-## Where the Project Fails (And Why That’s Valuable)
+## Where the Project Fails
 
 The main limitation is sample size only 354 vessels, with just 11 positives. A production‑ready IUU detection system would require hundreds or thousands of illegal examples from multiple regions and time periods. With such a small positive class, the model likely memorised patterns specific to those few vessels and will not generalise to unseen fleets. Moreover, the AIS dataset itself is a curated sample; it does not represent global fishing activity.
 
