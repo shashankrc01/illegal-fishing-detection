@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+iuu_env/
+venv/
+env/
+
+
+.env
+*.pyc
+__pycache__/
+data/
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+*.pkl
+*.joblib
+models/
+
+# IDE folders
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
